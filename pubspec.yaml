@@ -1,0 +1,40 @@
+name: padhnesathi
+description: PadhneSathi — Videos, Notes, MCQs & Tools for medical exam prep.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Networking + local storage
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+  provider: ^6.1.2
+
+  # UI / branding
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  flutter_animate: ^4.5.0
+  google_nav_bar: ^5.0.6
+
+  # Content viewers
+  video_player: ^2.9.2
+  youtube_player_flutter: ^9.1.1
+  webview_flutter: ^4.10.0
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

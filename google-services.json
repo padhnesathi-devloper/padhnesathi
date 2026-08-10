@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "612938581013",
+    "project_id": "amdta-481fc",
+    "storage_bucket": "amdta-481fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612938581013:android:2fb31302c081c58c7afa1c",
+        "android_client_info": {
+          "package_name": "com.padhnesathi.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "612938581013-mt8v050ca9uvjtfpaqqm5rqke4r6o1g7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOsoiWuavH0UlD_vrtFBM3Jl1_eU2ra5s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "612938581013-mt8v050ca9uvjtfpaqqm5rqke4r6o1g7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+.dart_tool/
+.packages
+build/
+android/local.properties
+android/.gradle/
+android/app/.cxx/
+android/gradlew
+android/gradlew.bat
+android/gradle/wrapper/gradle-wrapper.jar
+*.iml
+.idea/
